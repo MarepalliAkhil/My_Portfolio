@@ -48,7 +48,7 @@ h2{font:400 clamp(44px,8.2svh,84px)/.92 var(--d);letter-spacing:.005em;text-wrap
 .hero b{display:block;font:400 36px/1 var(--d);margin-bottom:6px}
 .hero p{max-width:40ch;margin:0 auto 12px;font-size:15px;line-height:1.4}.hero .btn{padding:0 14px;font-size:15px;white-space:nowrap}.hero .row{flex-wrap:nowrap;gap:8px}.hero{text-shadow:0 1px 10px #080508}.hero .btn{text-shadow:none}.hero .row{justify-content:center}
 #veil{position:absolute;z-index:3;left:0;right:0;bottom:-20%;height:54%;;background:linear-gradient(transparent,rgba(8,5,8,.86) 30%,var(--bg) 63%);pointer-events:none}
-#fb{display:none;position:absolute;z-index:3;bottom:0;left:50%;transform:translateX(-50%);height:78%;pointer-events:none}.nogl #fb{display:block}.nogl #gl{display:none}
+#flat{display:none;position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}.nogl #flat{display:block}.nogl #gl{display:none}#flat img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none}#fbb{-webkit-mask:linear-gradient(#000 38%,transparent 57%);mask:linear-gradient(#000 38%,transparent 57%)}
 @media(min-width:900px){.hero{text-align:left;display:flex;align-items:end;;flex-direction:column;align-items:start;gap:16px;padding-bottom:16px;max-width:330px}.hero p{margin:0}.hero .row{justify-content:flex-start}.hero b{font-size:54px}#veil{height:44%}}
 </style>
 <nav id="nav" aria-label="Sections"><div></div></nav>
@@ -62,7 +62,7 @@ h2{font:400 clamp(44px,8.2svh,84px)/.92 var(--d);letter-spacing:.005em;text-wrap
 <div class="bg" style="background:radial-gradient(60% 50% at 50% 30%,#4a3420,#1a110c 60%,transparent 90%),radial-gradient(50% 26% at 50% 92%,#6a4118,transparent)"></div>
 <div class="bg" style="background:var(--red)"></div>
 <h1 id="name" aria-label="Akhil Marepalli"></h1>
-<img id="fb" alt="Akhil Marepalli in a black shirt and gold aviator glasses">
+<div id="flat"><img id="fbc" alt=""><img id="fb" alt="Akhil Marepalli in a black shirt and gold aviator glasses"><img id="fbb" alt=""></div>
 <canvas id="gl" aria-hidden="true"></canvas>
 
 <section class="sc" aria-label="Home"><div id="veil"></div><div class="in" style="z-index:5"><div class="hero">
@@ -184,7 +184,7 @@ const road=[['Education',[['B.Tech, computer science','2023 to now','KL Universi
 const A={f:'images/akhil-front.webp',fm:'images/akhil-front-light.webp',b:'images/akhil-back.webp',bm:'images/akhil-back-light.webp',car:'images/akhil-car-photo.webp',cb:'images/black-car.webp'};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const tabs=['Home','About','Skills','Journey','Projects','Certificates','Contact'],ids=tabs.map(t=>t.toLowerCase()),N=tabs.length;
-$('#car').src=A.car;$('#fb').src=A.f;
+$('#car').src=A.car;$('#fb').src=A.f;$('#fbb').src=A.b;$('#fbc').src=A.cb;
 $('#nav div').innerHTML=tabs.map((t,i)=>`<a href="#${ids[i]}">${t}</a>`).join('');
 $('#marks').innerHTML=ids.map(i=>`<div class="mark" id="${i}"></div>`).join('');
 $('#name').innerHTML=[...'AKHIL'].map((c,i)=>`<span aria-hidden="true" style="transition-delay:${Math.abs(i-2)*.22}s">${c}</span>`).join('');
@@ -271,7 +271,10 @@ const frame=(dt,T)=>{
  if(tgt>.05&&tl<9)tl=9;if(ready||tl>=9||document.body.classList.contains('nogl'))tl+=dt;if(tl>1.5)stage.classList.remove('pre'),document.body.classList.remove('pre');
  scs.forEach((s,i)=>{const q=Math.abs(P-i),o=i==N-1?ss(.55,.95,P-i+1):i==0?1-ss(.02,.17,P):1-ss(.16,.46,q);s.style.opacity=o;if(i==1)s.classList.toggle('live',P>.72&&P<1.4);s.style.visibility=o>.004?'visible':'hidden';s.style.transform=i==N-1?`translateX(${(1-ss(.3,1,P-i+1))*18}%)`:i==1?'none':`translateY(${(i-P)*12}%)`;const b=bgs[i],g=1-ss(.2,.85,q);b.style.opacity=i?g:g*Math.min(1,tl/3);b.style.visibility=g>.004?'visible':'hidden';});
  const nm=$('#name'),o=1-ss(.05,.5,P);nm.style.opacity=o;nm.style.visibility=o>.01?'visible':'hidden';nm.style.transform=`translateY(${+nm.dataset.y}px) scale(${1+push*.25},${nm.dataset.s*(1+push*.25)})`;
- if(!ready)return;
+ if(!ready){ // no WebGL on this device: same scenes with flat photos
+  if(!document.body.classList.contains('nogl'))return;
+  const K=keys(),i=Math.min(N-2,Math.floor(P)),r=P-i,e=ss(0,1,r),v=j=>mix(K[i][j],K[i+1][j],e),u=v(2)*W/720,x=v(0)*W-360*u,y=v(1)*H,c=Math.cos(mix(K[i][3],K[i+1][3],ss(.12,.88,e))*Math.PI),k=Math.max(.02,Math.abs(c)),o=v(6)>.99?1:ss(.35,1,v(6));
+  $('#fb').style.cssText=`opacity:${c>0?o:0};transform:translate(${x+360*u*(1-k)}px,${y}px) scale(${u*k},${u})`;$('#fbb').style.cssText=`opacity:${c>0?0:o};filter:brightness(.8);transform:translate(${x+360*u*(1-k)}px,${y}px) scale(${u*k},${u})`;$('#fbc').style.cssText=`opacity:${1-ss(.02,.2,P)};transform:translate(${x-86*u}px,${y+208*u}px) scale(${u})`;return}
  const K=keys(),i=Math.min(N-2,Math.floor(P)),r=P-i,e=ss(0,1,r),a=K[i],b=K[i+1],v=j=>mix(a[j],b[j],e);
  const walk=0,as=W/H;smx+=(mx-smx)*.06;
  let w=v(2)*as*(1-.5*walk),h=w*1252/720;const st=tl*5.2;
@@ -287,7 +290,7 @@ const frame=(dt,T)=>{
  const vis=on*(1-ss(.02,.2,P));car.visible=vis>.004;car.scale.setScalar(w);car.position.set(fig.position.x+.9125*w,fig.position.y,0);cards[1].g.visible=false;
  uC.al.value=vis;uC.amb.value=.8*ss(.5,1.8,tl);uC.hl.value=vis*fl*(.86+(calm?0:.05*Math.sin(T*1.3)))*(1-ss(0,.1,P));uC.rim.value.set(rim[0],rim[1],rim[2]);
  const tk=1-ss(.15,.6,Math.abs(P-2));tr.forEach(x=>{x.visible=tk>.01;x.material.uniforms.T.value=T;x.material.uniforms.o.value=tk});
- $('#fb').style.opacity=0;R.render(scene,cam)};
+R.render(scene,cam)};
 const loop=n=>{const dt=Math.min(.05,(n-last)/1e3);last=n;if(!document.hidden)frame(dt,(n-t0)/1e3);requestAnimationFrame(loop)};
 document.body.classList.add('pre');
 addEventListener('resize',()=>size());size();
