@@ -49,7 +49,7 @@ h2{font:400 clamp(44px,8.2svh,84px)/.92 var(--d);letter-spacing:.005em;text-wrap
 .hero p{max-width:40ch;margin:0 auto 12px;font-size:15px;line-height:1.4}.hero .btn{padding:0 14px;font-size:15px;white-space:nowrap}.hero .row{flex-wrap:nowrap;gap:8px}.hero{text-shadow:0 1px 10px #080508}.hero .btn{text-shadow:none}.hero .row{justify-content:center}
 #key{background:radial-gradient(75% 46% at 50% 46%,#a5122a,#4a0815 48%,transparent 82%)}@media(min-width:900px){#key{background:radial-gradient(44% 62% at 72% 46%,#b3142d,#4d0917 50%,transparent 84%)}}
 #veil{position:absolute;z-index:3;left:0;right:0;bottom:-20%;height:54%;;background:linear-gradient(transparent,rgba(8,5,8,.86) 30%,var(--bg) 63%);pointer-events:none}
-#flat{display:none;position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}.nogl #flat{display:block}.nogl #gl{display:none}#flat img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none}#fbb{-webkit-mask:linear-gradient(#000 58%,transparent 78%);mask:linear-gradient(#000 58%,transparent 78%)}
+#flat{display:none;position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}.nogl #flat{display:block}.nogl #gl{display:none}#flat img{position:absolute;left:0;top:0;width:720px;height:1252px;transform-origin:0 0;max-width:none}#fbb{-webkit-mask:linear-gradient(#000 58%,transparent 78%);mask:linear-gradient(#000 58%,transparent 78%)}
 @media(min-width:900px){.hero{text-align:left;display:flex;align-items:end;;flex-direction:column;align-items:start;gap:16px;padding-bottom:16px;max-width:330px}.hero p{margin:0}.hero .row{justify-content:flex-start}.hero b{font-size:54px}#veil{height:44%}}
 </style>
 <nav id="nav" aria-label="Sections"><div></div></nav>
@@ -150,16 +150,16 @@ dialog::backdrop{background:rgba(5,2,4,.82)}dialog h3{font:400 48px/1 var(--d);p
 
 <style>
 #con{padding:0;background:var(--red)}
-#con img{position:absolute;object-fit:cover}
+#pic{position:absolute;overflow:hidden}#pic img{position:absolute;display:block;left:50%;top:56px;width:min(66%,290px);height:auto;transform:translateX(-50%)}
 #cream{position:absolute;background:var(--cream)}
 .ct{position:absolute;z-index:2}.ct h2{color:#fff}
 .ct ul{list-style:none;padding:0;margin-top:14px}.ct li a{display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:46px;text-decoration:none;font-weight:600;border-bottom:1.5px solid rgba(255,255,255,.45);overflow-wrap:anywhere}.ct li a:hover{border-color:#fff}.ct li span{font-weight:500}
-#con img{left:0;top:0;width:100%;height:calc(100% - 318px);object-position:50% 0;padding-top:58px;clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
-#cream{left:0;top:0;width:100%;height:calc(100% - 306px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
+#pic{left:0;top:0;width:100%;height:calc(100% - 328px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
+#cream{left:0;top:0;width:100%;height:calc(100% - 328px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
 .ct{left:20px;right:20px;bottom:18px}
-@media(min-width:900px){#con img{left:auto;right:0;width:56%;height:100%;object-position:50% 0;padding-top:84px;clip-path:polygon(26% 0,100% 0,100% 100%,0 100%)}#cream{left:auto;right:0;width:60%;height:100%;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}.ct{left:max(40px,calc(50vw - 620px));right:auto;width:min(39%,480px);bottom:auto;top:54%;transform:translateY(-50%)}}
+@media(min-width:900px){#pic{left:auto;right:0;width:56%;height:100%;clip-path:polygon(26% 0,100% 0,100% 100%,0 100%)}#pic img{left:54%;top:84px;width:auto;height:112%}#cream{left:auto;right:0;width:60%;height:100%;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}.ct{left:max(40px,calc(50vw - 620px));right:auto;width:min(39%,480px);bottom:auto;top:54%;transform:translateY(-50%)}}
 </style>
-<section class="sc" id="con" aria-label="Contact"><div id="cream"></div><img id="car" alt="Akhil Marepalli in a charcoal suit and white shirt"><div class="ct"><h2>Let’s build something reliable</h2><ul>
+<section class="sc" id="con" aria-label="Contact"><div id="cream"></div><div id="pic"><img id="car" alt="Akhil Marepalli in a charcoal suit and white shirt"></div><div class="ct"><h2>Let’s build something reliable</h2><ul>
 <li><a href="mailto:akhimarepalli666@gmail.com">Email<span>akhimarepalli666@gmail.com</span></a></li>
 <li><a href="tel:+919063946939">Phone<span>+91 90639 46939</span></a></li>
 <li><a href="https://www.linkedin.com/in/akhil-marepalli-56694532b" target="_blank" rel="noopener">LinkedIn<span>akhil-marepalli</span></a></li>
