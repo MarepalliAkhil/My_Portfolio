@@ -9,7 +9,7 @@ A cinematic, single-page portfolio. Stage light comes up on me beside my name; o
 | Path | What it is |
 | --- | --- |
 | `index.html` | The whole site: HTML, CSS and JavaScript |
-| `images/` | Photos, lighting maps, favicon and link preview |
+| `images/` | Photos, lighting maps, logo and link preview |
 | `film.mp4` | The 16-second film behind the "Watch film" button |
 
 Built with plain HTML, CSS and JavaScript, plus [Three.js](https://threejs.org) r128 for the 3D figure. There is no build step.
