@@ -1,6 +1,6 @@
 # Akhil Marepalli: portfolio
 
-A cinematic, single-page portfolio. Headlights reveal me beside a black classic car; on scroll I turn my back and face a wall of screens, each one a tab into skills, education, projects, certificates and contact.
+A cinematic, single-page portfolio. Stage light comes up on me beside my name; on scroll I turn my back and face a wall of screens, each one a tab into skills, education, projects, certificates and contact.
 
 **Live:** https://marepalliakhil.github.io/My_Portfolio/
 
