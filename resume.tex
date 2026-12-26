@@ -1,0 +1,68 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage[a4paper,margin=0.5in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage{titlesec,enumitem,tabularx,array}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-6pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\setlist[itemize]{leftmargin=12pt,itemsep=0pt,topsep=1pt,parsep=0pt}
+\newcommand{\row}[2]{\textbf{#1}\hfill #2\\}
+\newcommand{\sub}[2]{\textit{#1}\hfill #2\\[2pt]}
+\newcommand{\proj}[3]{{\large\bfseries\href{#1}{#2}}\\\textit{Tech: #3}\vspace{-2pt}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries AKHIL MAREPALLI}\\[1pt]
+Vijayawada, India\\
+\href{mailto:akhimarepalli666@gmail.com}{akhimarepalli666@gmail.com} $|$ \href{https://www.linkedin.com/in/akhil-marepalli-56694532b}{LinkedIn} $|$ \href{https://github.com/MarepalliAkhil}{GitHub} $|$ \href{https://marepalliakhil.github.io/My_Portfolio/}{Portfolio} $|$ +91-9063946939
+\end{center}
+\section{Summary}
+B.Tech CSE undergraduate (CGPA 8.7) with hands-on experience in full-stack development, Python/ML projects, and Linux and networking coursework (Red Hat RH134, Cisco, Azure AZ-900). Looking for a software or infrastructure role where I can build, deploy, and troubleshoot reliable systems.
+\section{Education}
+\row{KL University, Vijayawada}{2023 -- Present}
+\sub{B.Tech in Computer Science Engineering}{CGPA: 8.7}
+\row{Sree Chaitanya Junior College, Khammam}{2021 -- 2023}
+\sub{Intermediate (TSBIE)}{Marks: 944}
+\row{Sree Vidhyanikethan High School, Khammam}{2021}
+\textit{SSC}\hfill CGPA: 10.0
+\section{Projects}
+\proj{https://alankar-akhil.vercel.app}{Alankar --- Salon, Spa \& Beauty Parlor Management Platform}{React 18, TypeScript, Django 5, Django REST Framework, PostgreSQL, WebSockets}
+\begin{itemize}
+\item Built a full-stack booking and business platform with 4 role-based portals (customer, receptionist, stylist, admin), 73 pages and 294 REST endpoints governed by one deny-by-default permission policy.
+\item Implemented dual-approval booking, expiring payment links, overlap-safe slot holds (PostgreSQL exclusion constraints), POS with GST and coupons, stock ledgers, payroll linked to ratings, and live WebSocket chat encrypted per conversation (AES-256-GCM).
+\item Wrote 2,415 automated tests (pytest, Vitest, Playwright, axe) and deployed on Vercel, Render and Neon with GitHub Actions CI; secured sign-in with Argon2, httpOnly JWT cookies, CSRF and email one-time codes.
+\end{itemize}
+\vspace{4pt}
+\proj{https://talentpath-akhil.vercel.app/}{TalentPath --- Hire-to-Onboard Recruitment Platform}{React 18, TypeScript, Tailwind CSS, Django 5.2, Django Channels, PostgreSQL}
+\begin{itemize}
+\item Built a hiring platform covering jobs, applications, timed assignments, interviews, offers, onboarding, leave, attendance and payslips, with separate screens for 6 roles (candidate, recruiter, manager, employee, HR, admin).
+\item Designed an explainable 0--100 match score and blind screening that hides identity until the technical interview; a fairness check over 120 resume variants produced 0 score changes.
+\item Added HIRA, a rule-based assistant that books interview slots without double booking; sensitive data encrypted at rest; deployed on Vercel, Render and Neon with GitHub Actions CI.
+\end{itemize}
+\section{Experience}
+\row{AI-ML Virtual Intern --- EduSkills (AICTE), Google for Developers}{Jul 2025 -- Sep 2025}
+\vspace{-11pt}\begin{itemize}
+\item Built Python machine learning workflows on real-world datasets: supervised models, preprocessing and model evaluation.
+\end{itemize}\vspace{3pt}
+\row{Artificial Intelligence Intern --- Edunet Foundation (AICTE)}{Jun 2025 -- Jul 2025}
+\vspace{-11pt}\begin{itemize}
+\item Hands-on labs in NLP concepts, AI workflows and intelligent system design.
+\end{itemize}
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.5in}X@{}}
+\textbf{Languages:} & Java, Python, C\\
+\textbf{Web Development:} & HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Tailwind CSS\\
+\textbf{Backend \Backend \& Databases: Data:} & Django, Django REST Framework, Spring Boot, FastAPI, Flask, JDBC, REST APIs, SQL, PostgreSQL, MySQL\\
+\textbf{AI/ML:} & Machine Learning, NLP, Data Preprocessing, Model Evaluation\\
+\textbf{Networking:} & TCP/IP, Networking Fundamentals, Multicloud Networking\\
+\textbf{Systems \& Tools:} & Linux (Red Hat), Git, GitHub, GitHub Actions, Postman, Vercel\\
+\textbf{Core Concepts:} & Data Structures \& Algorithms, OOP, DBMS, Operating Systems, MVC Architecture
+\end{tabularx}
+\section{Certifications}
+\begin{itemize}
+\item \href{https://drive.google.com/file/d/1XaYnivJrknhpRw_Nn-41Nnmwtcd4CySP/view}{Cisco Networking Essentials}
+\item \href{https://drive.google.com/file/d/1ELZ8OGIhD29cXd4b8BRM6Q-vSmVT4zhM/view}{Red Hat System Administration II (RH134) --- Certificate of Attendance}
+\item \href{https://drive.google.com/file/d/1yyYkbwYhXaJjKs6WBfLklgz614RFHaxu/view}{Microsoft Azure Fundamentals (AZ-900)}
+\item \href{https://drive.google.com/file/d/1dnHehJcSKJH5yUw0QePhVuravKuQj6-M/view}{Cambridge Linguaskill General --- English, Average Score 161 (CEFR B2)}
+\end{itemize}
+\end{document}
