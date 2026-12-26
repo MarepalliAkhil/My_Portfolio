@@ -1,303 +1,287 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Akhil Marepalli</title>
-<meta name="claude:search" content="Personal portfolio of Akhil Marepalli, a full-stack developer and computer science student. It opens with his name changing between Telugu, Hindi, Kannada and English, then a red curtain reveals him in a charcoal suit beside his name in red. Scroll through about, a work list with screenshot previews, education, certificates, a line of text whose letters fly into place, and a large let's talk contact section.">
-<meta name="description" content="Akhil Marepalli, full-stack developer. B.Tech CSE at KL University. Alankar and TalentPath, both live.">
-<meta name="theme-color" content="#080508">
-<meta property="og:title" content="Akhil Marepalli">
-<meta property="og:description" content="Full-stack developer who ships to the cloud. B.Tech CSE at KL University.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://marepalliakhil.github.io/My_Portfolio/">
-<meta property="og:image" content="https://marepalliakhil.github.io/My_Portfolio/images/preview.jpg">
+<meta name="description" content="Akhil Marepalli, B.Tech CSE at KL University. Full-stack, Python and machine learning, Linux and networking.">
 <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 <link rel="icon" href="images/logo-96.png" sizes="96x96" type="image/png">
 <link rel="apple-touch-icon" href="images/logo-180.png">
+<meta name="theme-color" content="#080508">
+<meta property="og:title" content="Akhil Marepalli">
+<meta property="og:description" content="Full-stack, Python and machine learning, Linux and networking.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marepalliakhil.github.io/My_Portfolio/">
+<meta property="og:image" content="https://marepalliakhil.github.io/My_Portfolio/images/preview.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Telugu:wght@600&family=Noto+Sans+Devanagari:wght@600&family=Noto+Sans+Kannada:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#080508;--ink:#f6ece4;--dim:#cbbcb4;--red:#e5132d;--cream:#f2dfba;--amber:#ffb45c;--line:rgba(246,236,228,.16);--d:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif}
+:root{color-scheme:dark;--ink:#f6ece4;--dim:#b9aaa3;--red:#e5132d;--cream:#f2dfba;--amber:#ffb45c;--bg:#080508;--d:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}a{color:inherit}img{display:block;max-width:100%}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+html{scroll-snap-type:y mandatory;background:var(--bg);scrollbar-width:none}html::-webkit-scrollbar{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0}a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 :focus-visible{outline:2px solid var(--cream);outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.h2{font:400 clamp(52px,9vw,112px)/.9 var(--d);text-wrap:balance}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
-.btn:hover{background:#ff2a44}.btn.alt{background:transparent;box-shadow:inset 0 0 0 1.5px rgba(246,236,228,.6)}.btn.alt:hover{background:rgba(246,236,228,.1)}
-.btn svg{width:15px;height:15px;flex:none}.row{display:flex;flex-wrap:wrap;gap:10px}
+h2{font:400 clamp(44px,8.2svh,84px)/.92 var(--d);letter-spacing:.005em;text-wrap:balance}
+.mark{height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always}
+#stage{position:fixed;inset:0;height:100vh;height:100svh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.bg,.sc{position:absolute;inset:0;opacity:0;visibility:hidden}
+.bg{z-index:1;pointer-events:none}.sc{z-index:4;padding:76px 20px 22px}
+.sc>.in{height:100%;max-width:1240px;margin:auto;position:relative}
+@media(min-width:900px){h2{font-size:clamp(52px,9.6svh,104px)}}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border-radius:3px;transition:background .2s}
+.btn:hover{background:#ff2a44}.btn.alt{background:rgba(12,8,11,.6);box-shadow:inset 0 0 0 1.5px rgba(246,236,228,.55)}.btn.alt:hover{background:rgba(246,236,228,.14)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body class="wait">
+</style></head><body>
 
 <style>
-#pre{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:var(--bg)}
-#pre div{display:grid;justify-items:center;gap:20px}
-#pre img{width:84px;height:84px;border-radius:50%;box-shadow:0 0 0 3px var(--bg),0 0 0 4.5px rgba(246,236,228,.5)}
-#pre p{font:600 clamp(24px,6vw,36px)/1.3 "Instrument Sans","Noto Sans Telugu","Noto Sans Devanagari","Noto Sans Kannada",sans-serif;min-height:1.4em;text-align:center;padding:0 16px}
-#pre small{position:absolute;bottom:22px;font-size:14px;color:var(--dim)}
-#cur{position:fixed;inset:0;z-index:61;background:var(--red);transform:translateY(101%);pointer-events:none}
-.go #cur{animation:cu 1.25s cubic-bezier(.76,0,.24,1) forwards}
-@keyframes cu{0%{transform:translateY(101%)}46%,54%{transform:none}100%{transform:translateY(-101%)}}
-.done #pre,.done #cur{display:none}
-</style>
-<div id="pre" aria-hidden="true"><div><img src="images/akhil-face.webp" alt="" width="84" height="84"><p id="say">అఖిల్ మారేపల్లి</p></div><small>Tap to skip</small></div>
-<div id="cur" aria-hidden="true"></div>
+#nav{position:fixed;top:0;left:0;right:0;z-index:10;transition:opacity .8s;background:linear-gradient(rgba(8,5,8,.9),rgba(8,5,8,.6) 60%,transparent)}
+#nav div{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:8px 10px 14px;max-width:1280px;margin:auto}#nav div::-webkit-scrollbar{display:none}
+#nav a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 13px;text-decoration:none;font-weight:500;font-size:15px;color:#dccfc8;position:relative;transition:color .3s}
+#nav a::after{content:"";position:absolute;left:13px;right:13px;bottom:7px;height:2px;background:var(--red);transform:scaleX(0);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#nav a[aria-current]{color:#fff}#nav a[aria-current]::after{transform:none}
+@media(min-width:900px){#nav div{justify-content:center;padding-top:14px}#nav a{padding:0 18px}#nav a::after{left:18px;right:18px}}
+#name{position:absolute;z-index:2;left:0;right:0;top:0;margin:0;font:400 200px/1 var(--d);text-align:center;white-space:nowrap;transform-origin:50% 0;letter-spacing:.02em;pointer-events:none;will-change:transform,opacity}
+#name span{display:inline-block;color:var(--red);transition:opacity .9s,filter .9s;background:linear-gradient(#ff2f49 20%,#e5132d 78%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+@media(min-width:900px){#name{text-align:left;left:max(20px,calc(50vw - 620px));transform-origin:0 0}}
+.pre #name span{opacity:0;filter:blur(14px)}.pre #nav{opacity:0}
+.pre .hero{opacity:0;transform:translateY(14px)}
+.hero{position:absolute;left:0;right:0;bottom:0;text-align:center;transition:opacity .9s,transform .9s}
 
-<style>
-#hd{position:fixed;z-index:40;top:0;left:0;right:0;transition:background .3s,backdrop-filter .3s}
-#hd.sc{background:rgba(8,5,8,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
-#hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 30px/1 var(--d);letter-spacing:.02em}
-.logo img{width:30px;height:30px;border-radius:7px}.logo b{color:var(--red);font-weight:400}
-#hd nav{display:flex;gap:8px;align-items:center}#hd .btn{min-height:44px;padding:0 18px}
-#mb{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;font-weight:600;box-shadow:inset 0 0 0 1.5px rgba(246,236,228,.4)}
-#mb i{display:grid;gap:4px}#mb i::before,#mb i::after{content:"";width:16px;height:1.5px;background:currentColor;display:block}
-@media(max-width:420px){#hd .btn,#mb{padding:0 14px}.logo{font-size:26px}}@media(max-width:340px){#hd .btn{display:none}}
-#menu{position:fixed;inset:0;z-index:45;background:#120a0e;display:flex;flex-direction:column;padding:88px 20px 26px;clip-path:circle(0 at calc(100% - 52px) 34px);visibility:hidden;transition:clip-path .7s cubic-bezier(.76,0,.24,1),visibility 0s .7s;overflow-y:auto}
-#menu.open{clip-path:circle(150% at calc(100% - 52px) 34px);visibility:visible;transition:clip-path .7s cubic-bezier(.76,0,.24,1)}
-#menu ul{max-width:1240px;width:100%;margin:0 auto}
-#menu li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;font:400 clamp(46px,9vh,92px)/1 var(--d);transition:color .2s,padding .3s}
-#menu li a span{font:500 15px/1 "Instrument Sans",sans-serif;color:var(--dim)}
-#menu li a:hover{color:var(--red);padding-left:10px}
-#menu .ft{max-width:1240px;width:100%;margin:auto auto 0;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:end}
-#menu .ft p{font:400 34px/1 var(--d)}
-#xm{position:fixed;z-index:46;top:12px;right:20px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;background:var(--ink);color:#120a0e;display:none}
-#menu.open~#xm{display:block}
+.hero b{display:block;font:400 36px/1 var(--d);margin-bottom:6px}
+.hero p{max-width:40ch;margin:0 auto 12px;font-size:15px;line-height:1.4}.hero .btn{padding:0 14px;font-size:15px;white-space:nowrap}.hero .row{flex-wrap:nowrap;gap:8px}.hero{text-shadow:0 1px 10px #080508}.hero .btn{text-shadow:none}.hero .row{justify-content:center}
+#key{background:radial-gradient(75% 46% at 50% 46%,#a5122a,#4a0815 48%,transparent 82%)}@media(min-width:900px){#key{background:radial-gradient(44% 62% at 72% 46%,#b3142d,#4d0917 50%,transparent 84%)}}
+#veil{position:absolute;z-index:3;left:0;right:0;bottom:-20%;height:54%;;background:linear-gradient(transparent,rgba(8,5,8,.86) 30%,var(--bg) 63%);pointer-events:none}
+#flat{display:none;position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}.nogl #flat{display:block}.nogl #gl{display:none}#flat img{position:absolute;left:0;top:0;width:720px;height:1252px;transform-origin:0 0;max-width:none}#fbb{-webkit-mask:linear-gradient(#000 58%,transparent 78%);mask:linear-gradient(#000 58%,transparent 78%)}
+@media(min-width:900px){.hero{text-align:left;display:flex;align-items:end;;flex-direction:column;align-items:start;gap:16px;padding-bottom:16px;max-width:330px}.hero p{margin:0}.hero .row{justify-content:flex-start}.hero b{font-size:54px}#veil{height:44%}}
 </style>
-<header id="hd"><div class="wrap"><a class="logo" href="#home" aria-label="Akhil Marepalli, home"><img src="images/logo.svg" alt="" width="30" height="30"><span>AKHIL<b>.</b></span></a>
-<nav><a class="btn" href="#contact">Let’s talk</a><button id="mb" aria-expanded="false" aria-controls="menu"><i></i>Menu</button></nav></div></header>
-<div id="menu" aria-label="Menu" role="dialog" aria-modal="true"><ul>
-<li><a href="#home">Home<span>Start</span></a></li><li><a href="#about">About<span>Who I am</span></a></li><li><a href="#work">Work<span>Alankar, TalentPath</span></a></li><li><a href="#journey">Journey<span>Education and internships</span></a></li><li><a href="#certificates">Certificates<span>4 earned</span></a></li><li><a href="#contact">Contact<span>Let’s talk</span></a></li></ul>
-<div class="ft"><p>Got an idea? Let’s talk.</p><div class="row"><a class="btn" href="mailto:akhimarepalli666@gmail.com">Get in touch</a><a class="btn alt" href="Akhil_Marepalli_Resume.pdf" download>Download CV</a></div></div></div>
-<button id="xm">Close</button>
-
-<style>
-.hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;isolation:isolate}
-.hero .glow{position:absolute;inset:0;z-index:-2;background:radial-gradient(78% 46% at 50% 54%,#a5122a,#4a0815 48%,transparent 82%)}
-.name{position:absolute;z-index:-1;top:72px;left:0;right:0;text-align:center;font:400 min(43vw,44svh)/.8 var(--d);letter-spacing:.01em;white-space:nowrap}
-.name span{display:inline-block;background:linear-gradient(#ff2f49 20%,#e5132d 78%);-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .9s}
-.me{position:absolute;bottom:0;left:50%;height:66%;width:auto;max-width:none;transform:translateX(-50%);transition:opacity 1.2s .15s,transform 1.4s .15s cubic-bezier(.2,.8,.2,1);-webkit-mask:linear-gradient(#000 70%,transparent 99%);mask:linear-gradient(#000 70%,transparent 99%)}
-.veil{position:absolute;left:0;right:0;bottom:0;height:52%;background:linear-gradient(transparent,rgba(8,5,8,.8) 38%,var(--bg) 78%)}
-.copy{position:absolute;left:0;right:0;bottom:0;padding-bottom:22px;transition:opacity 1s .45s,transform 1s .45s}
-.copy .hi{font-weight:500;color:var(--cream);margin-bottom:6px}
-.copy h2{font:400 clamp(40px,11vw,64px)/.92 var(--d);max-width:13ch;text-wrap:balance}
-.copy .sub{margin:12px 0 18px;max-width:42ch;color:#e9ddd5;font-size:15.5px;line-height:1.45}
-.soc{display:flex;gap:6px;margin-top:14px}
-.soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);transition:background .2s}
-.soc a:hover{background:rgba(246,236,228,.12)}.soc svg{width:18px;height:18px}
-.wait .name span{transform:translateY(105%)}.wait .me{opacity:0;transform:translate(-50%,6%)}.wait .copy{opacity:0;transform:translateY(16px)}
-.name span:nth-child(2){transition-delay:.07s}.name span:nth-child(3){transition-delay:.14s}.name span:nth-child(4){transition-delay:.21s}.name span:nth-child(5){transition-delay:.28s}
-.name i{display:inline-block;overflow:hidden;vertical-align:top;font-style:normal;padding-bottom:.04em}
-@media(min-width:900px){
-.hero .glow{background:radial-gradient(42% 64% at 72% 50%,#b3142d,#4d0917 50%,transparent 84%)}
-.name{text-align:right;left:auto;right:max(20px,calc(50vw - 620px));top:84px;font-size:min(24vw,40svh)}
-.me{left:64%;height:88%}
-.veil{display:none}
-.copy{bottom:5svh;padding-bottom:0}.copy .in{max-width:450px}
-.copy h2{font-size:clamp(48px,5.4vw,72px)}
-.copy .sub{font-size:17px}}
-</style>
+<nav id="nav" aria-label="Sections"><div></div></nav>
 <main>
-<section id="home" class="hero" aria-label="Home">
-<div class="glow"></div>
-<h1 class="name" aria-label="Akhil Marepalli"><i aria-hidden="true"><span>A</span><span>K</span><span>H</span><span>I</span><span>L</span></i></h1>
-<img class="me" src="images/akhil-front.webp" alt="Akhil Marepalli in a charcoal suit and white shirt" width="1296" height="2254" fetchpriority="high">
-<div class="veil"></div>
-<div class="copy"><div class="wrap"><div class="in">
-<p class="hi">Hi, I’m Akhil Marepalli</p>
-<h2>Full-stack developer who ships to the cloud</h2>
-<p class="sub">B.Tech CSE at KL University, graduating 2027. I build web platforms end to end, from the database to deployment.</p>
-<div class="row"><a class="btn" href="#work">View my work</a><a class="btn alt" href="Akhil_Marepalli_Resume.pdf" download>Download CV<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5 12 7.5M3 14h10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
-<ul class="soc">
-<li><a href="https://github.com/MarepalliAkhil" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
-<li><a href="https://www.linkedin.com/in/akhil-marepalli-56694532b" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4 0 4.87 2.5 4.87 5.8V21h-4v-5.2c0-1.25-.02-2.85-1.75-2.85-1.75 0-2.02 1.36-2.02 2.76V21H9.5z"/></svg></a></li>
-<li><a href="mailto:akhimarepalli666@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
-</ul></div></div></div>
-</section>
+<div id="stage" class="pre">
+<div class="bg" id="key"></div>
+<div class="bg" style="background:radial-gradient(60% 24% at 50% 88%,#6b1a22,#260a10 60%,transparent 90%),radial-gradient(60% 34% at 50% 30%,#2a0a12,transparent 85%)"><div class="refl"></div><div class="ring" style="width:min(128vw,900px);height:22%;bottom:-3%"></div><div class="ring" style="width:min(98vw,700px);height:16%;bottom:-.5%;opacity:.6"></div></div>
+<div class="bg" style="background:radial-gradient(60% 40% at 50% 48%,#7c1030,#240a1c 60%,transparent 85%)"></div>
+<div class="bg" style="background:radial-gradient(80% 46% at 50% 4%,#7a4214,#2a1508 55%,transparent 85%),radial-gradient(50% 24% at 50% 100%,#4a2309,transparent)"></div>
+<div class="bg" style="background:radial-gradient(64% 34% at 50% 80%,#6b2430,#1c0f18 60%,transparent 90%)"><div id="ring"></div></div>
+<div class="bg" style="background:radial-gradient(60% 50% at 50% 30%,#4a3420,#1a110c 60%,transparent 90%),radial-gradient(50% 26% at 50% 92%,#6a4118,transparent)"></div>
+<div class="bg" style="background:var(--red)"></div>
+<h1 id="name" aria-label="Akhil Marepalli"></h1>
+<div id="flat"><img id="fb" alt="Akhil Marepalli in a charcoal suit and white shirt"><img id="fbb" alt=""></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<section class="sc" aria-label="Home"><div id="veil"></div><div class="in" style="z-index:5"><div class="hero">
+<div><b>Akhil Marepalli</b><p>Computer science student in Vijayawada, building full-stack and machine learning systems.</p></div>
+<div class="row"><a class="btn" href="#projects">See projects</a><a class="btn alt" href="#contact">Contact</a><button class="btn alt" id="play">Watch film</button></div></div></div></section>
 
 <style>
-#about{padding:84px 0 96px;overflow:hidden}
-.marq{display:flex;overflow:hidden;border-block:1px solid var(--line);padding:10px 0;margin-bottom:56px}
-.marq div{display:flex;flex:none;gap:34px;padding-right:34px;animation:mq 26s linear infinite;font:400 clamp(56px,10vw,128px)/1 var(--d);white-space:nowrap;align-items:center}
-.marq span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--ink)}
-.marq svg{width:.4em;height:.4em;flex:none;color:var(--red)}
-@keyframes mq{to{transform:translateX(-100%)}}
-.ab{display:grid;gap:36px}
-.pic{position:relative;aspect-ratio:4/5;max-width:440px;background:var(--red);border-radius:0 200px 0 0;overflow:hidden}
-.pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset -10px 10px 0 var(--cream)}
-.pic img{position:absolute;left:0;bottom:0;width:100%;height:auto}
-.ab .txt>p{margin:20px 0 0;max-width:56ch;color:#e9ddd5;font-size:17px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;margin:30px 0 0}
-.facts div{font-size:14.5px;color:var(--dim);line-height:1.3}.facts dt{font:400 clamp(44px,6vw,62px)/1 var(--d);color:var(--ink)}
-.sk{margin-top:36px;border-top:1px solid var(--line)}
-.sk li{display:grid;gap:4px;padding:12px 0;border-bottom:1px solid var(--line)}
-.sk b{font-weight:600;color:var(--amber);font-size:14.5px}.sk span{font-size:15.5px}
-@media(min-width:900px){.ab{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}.pic{position:sticky;top:96px}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.sk li{grid-template-columns:200px 1fr;gap:20px}}
+#hub{z-index:2;padding:0}
+.tv{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden;text-align:left;text-decoration:none;padding:8px 10px;border-radius:7px;background:#0c090d;box-shadow:inset 0 0 0 1.5px rgba(255,205,195,.5),inset 0 0 22px rgba(255,90,90,.16),0 0 26px var(--g,rgba(255,70,80,.34)),0 18px 34px rgba(0,0,0,.7);transform:translate(-50%,-50%) perspective(900px) rotateY(var(--ry)) rotateZ(var(--rz));opacity:0}
+.live .tv{opacity:1;transition:opacity .16s steps(3) var(--on),transform .35s,box-shadow .3s}
+a.tv:hover,button.tv:hover,.tv:focus-visible{transform:translate(-50%,-50%) perspective(900px) scale(1.07);box-shadow:inset 0 0 0 2px #fff,0 0 60px rgba(255,90,90,.6);z-index:3}
+.tv>svg,.tv>img{position:absolute;z-index:0;right:0;top:0;height:100%;width:56%;object-fit:cover}
+.tv::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0c090d 46%,rgba(12,9,13,.5) 66%,transparent)}
+.tv b,.tv span,.tv p,.tv h2{position:relative;z-index:2}
+.tv b{font:400 clamp(19px,1.95vw,32px)/1 var(--d);color:#fff}.tv span{font-size:13px;line-height:1.2;color:#eadbd3}
+.tv h2{font-size:clamp(29px,2.7vw,44px);line-height:.98}.tv p{font-size:clamp(13.5px,1.08vw,17px);line-height:1.35;margin-top:5px;max-width:46ch}
+.tv.big{padding:12px 16px}.tv.big>img{width:38%;object-position:50% 0}.tv.big::before{background:linear-gradient(90deg,#0c090d 58%,rgba(12,9,13,.3) 80%,transparent)}.tv.big h2{max-width:8.8em}.tv.big p{max-width:72%}
+.wide{display:none!important}
+@media(min-width:900px){.wide{display:flex!important}.tv{padding:14px 18px;border-radius:10px}.tv span{font-size:15px}.tv.big{padding:20px 24px}}
+.ring{position:absolute;left:50%;translate:-50% 0;border-radius:50%;border:2px solid rgba(255,190,160,.75);box-shadow:0 0 26px rgba(255,90,60,.6),inset 0 0 40px rgba(255,80,60,.3)}
+.refl{position:absolute;left:0;right:0;bottom:0;height:26%;background:repeating-linear-gradient(90deg,transparent 0 7%,rgba(255,60,70,.16) 9%,transparent 12%,transparent 17%,rgba(255,190,150,.13) 19%,transparent 22%);-webkit-mask:linear-gradient(transparent,#000 35%,transparent);mask:linear-gradient(transparent,#000 35%,transparent);filter:blur(7px)}
 </style>
-<section id="about" aria-label="About">
-<div class="marq" aria-hidden="true"><div id="mq"></div></div>
-<div class="wrap ab">
-<figure class="pic"><img src="images/akhil-half.webp" alt="Akhil Marepalli" width="800" height="1000" loading="lazy"></figure>
-<div class="txt">
-<h2 class="h2">I build it, deploy it and fix it when it breaks</h2>
-<p>B.Tech CSE undergraduate with hands-on experience in Python and ML projects, full-stack development, and Linux and networking (Red Hat RH134, Cisco, Azure AZ-900). I’m looking for a software or infrastructure role where I can build, deploy and troubleshoot reliable systems.</p>
-<dl class="facts">
-<div><dt>8.7</dt><dd>CGPA at KL University</dd></div>
-<div><dt>2</dt><dd>platforms live online</dd></div>
-<div><dt>2,415</dt><dd>automated tests in Alankar</dd></div>
-<div><dt>2</dt><dd>AI and ML internships</dd></div>
-</dl>
-<ul class="sk" id="skills" aria-label="Skills"></ul>
-</div></div>
-</section>
+<section class="sc" id="hub" aria-label="About"></section>
 
 <style>
-#work{padding:40px 0 100px}
-#work .hd2{display:grid;gap:10px;margin-bottom:36px}#work .hd2 p{color:var(--dim);max-width:44ch}
-.list{border-top:1px solid var(--line)}
-.pj{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;width:100%;text-align:left;padding:20px 0;border-bottom:1px solid var(--line)}
-.pj .th{width:104px;aspect-ratio:16/10;object-fit:cover;object-position:0 0;border-radius:6px;box-shadow:0 0 0 1px var(--line)}
-.pj .nm{display:block;font:400 clamp(44px,9vw,104px)/.95 var(--d);transition:color .25s}
-.pj .tc{display:block;font-size:14px;color:var(--amber);margin-top:4px}
-.pj .ds{display:block;font-size:15.5px;color:#e9ddd5;margin-top:6px;max-width:58ch}
-.pj .ar{display:none}
-.pj:hover .nm,.pj:focus-visible .nm{color:var(--red)}
-#peek{position:fixed;z-index:30;left:0;top:0;width:min(380px,30vw);aspect-ratio:16/10;object-fit:cover;object-position:0 0;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px var(--line);pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.8);transition:opacity .25s,transform .3s}
-#peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
-@media(min-width:900px){#work .hd2{grid-template-columns:1fr auto;align-items:end}.pj{grid-template-columns:180px minmax(0,1fr) 56px;gap:32px;padding:30px 0}.pj .th{width:180px}.pj .ar{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);transition:background .25s,transform .3s}.pj:hover .ar{background:var(--red);transform:rotate(45deg)}.pj .ar svg{width:20px;height:20px}}
-@media(hover:hover) and (pointer:fine) and (min-width:900px){.pj .th{opacity:.85}}
+.sk{text-align:center}.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:12px -20px 0;padding:2px 20px}.cats::-webkit-scrollbar{display:none}
+.cats button{flex:none;min-height:44px;padding:0 15px;border-radius:99px;font-weight:500;font-size:15px;background:rgba(20,10,18,.72);box-shadow:inset 0 0 0 1px rgba(255,170,180,.28)}
+.cats button[aria-selected=true]{background:var(--ink);color:#1a0a10}
+#tiles{position:absolute;inset:150px 0 0;pointer-events:none}
+.tile{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;animation:fl 6s ease-in-out infinite alternate;animation-delay:var(--dl)}
+.tile i{font-style:normal;display:grid;place-items:center;text-align:center;min-width:92px;max-width:150px;min-height:54px;padding:9px 14px;font-weight:600;font-size:15px;line-height:1.2;background:linear-gradient(150deg,#33202b,#150b13 70%);border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,200,205,.35),inset 0 0 0 1px rgba(255,120,140,.16),0 16px 30px rgba(0,0,0,.6),0 0 34px rgba(229,19,45,.2);transform:perspective(500px) rotateY(var(--ry)) rotateX(6deg);animation:pop .7s cubic-bezier(.2,1.2,.3,1) backwards;animation-delay:var(--dp)}
+@keyframes fl{to{translate:-50% calc(-50% + 12px)}}@keyframes pop{from{opacity:0;transform:perspective(500px) translateZ(-300px)}}
+@media(min-width:900px){.cats{justify-content:center}.tile i{font-size:18px;min-width:140px;max-width:210px;min-height:78px}}
 </style>
-<section id="work" aria-label="Work"><div class="wrap">
-<div class="hd2"><h2 class="h2">Selected work</h2><p>Two platforms I designed, built and deployed on my own. Tap one for the details.</p></div>
-<ul class="list" id="list"></ul></div>
-<img id="peek" alt="" aria-hidden="true">
-</section>
+<section class="sc" aria-label="Skills"><div class="in"><div class="sk"><h2>What I work with</h2><div class="cats" role="tablist" aria-label="Skill groups"></div></div><div id="tiles" role="tabpanel" aria-live="polite"></div></div></section>
 
 <style>
-#journey{padding:20px 0 100px}
-.jr{display:grid;gap:40px;margin-top:36px}
-.jr h3{font:400 30px/1 var(--d);color:var(--amber);margin-bottom:10px}
-.jr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line)}
-.jr li b{font:400 30px/1.05 var(--d)}.jr li span{color:var(--amber);font-weight:500;font-size:14.5px;white-space:nowrap;padding-top:4px}.jr li p{grid-column:1/-1;color:#e9ddd5;font-size:15.5px}
-@media(min-width:900px){.jr{grid-template-columns:1fr 1fr;gap:56px}}
+.road{display:flex;flex-direction:column}
+.trk{flex:1;display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.trk h3{font:400 25px/1 var(--d);color:var(--amber);margin:0 0 6px}
+.trk ol{list-style:none;margin:0;padding:0}
+.trk li{position:relative;padding:0 0 11px 26px}
+.trk li::before{content:"";position:absolute;left:4px;top:8px;width:11px;height:11px;border-radius:50%;background:#ffd9a0;box-shadow:0 0 0 4px rgba(255,130,50,.35),0 0 18px 5px rgba(255,110,40,.6)}
+.trk li::after{content:"";position:absolute;left:9px;top:22px;bottom:-6px;width:1.5px;background:linear-gradient(#ffb45c,rgba(255,120,50,.35))}
+.trk li:last-child::after{display:none}
+.trk b{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:400 24px/1.1 var(--d)}.trk b span{color:var(--amber);white-space:nowrap;font-size:20px}
+.trk p{font-size:14.5px;line-height:1.35;color:#ecdccd}
+.trk section{background:linear-gradient(170deg,rgba(58,30,15,.86),rgba(18,10,8,.88));padding:13px 15px 3px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+@media(max-height:690px) and (max-width:899px){.trk{gap:7px;margin-top:4px}.trk section{padding:9px 13px 0}.trk li{padding-bottom:7px}.trk p{font-size:13.5px;line-height:1.3}.trk b{font-size:21px}.trk b span{font-size:18px}.trk h3{font-size:22px;margin-bottom:3px}}
+@media(min-width:900px){.trk{flex:none;flex-direction:row;gap:26px;margin-top:40px}.trk section{flex:2;padding:24px 26px 22px}.trk section:first-child{flex:3}.trk h3{font-size:38px;margin-bottom:22px}.trk ol{display:flex;gap:22px}.trk li{flex:1;padding:34px 0 0}.trk li::before{left:0;top:4px;width:14px;height:14px}.trk li::after{left:24px;right:-16px;top:10px;bottom:auto;width:auto;height:1.5px}.trk b{flex-direction:column-reverse;font-size:32px;gap:4px;justify-content:flex-end}.trk b span{font-size:26px}.trk p{font-size:16px;margin-top:8px}.road h2{text-align:center}}
 </style>
-<section id="journey" aria-label="Journey"><div class="wrap"><h2 class="h2">The road so far</h2><div class="jr" id="jr"></div></div></section>
+<section class="sc" aria-label="Journey"><div class="in road"><h2>The road so far</h2><div class="trk"></div></div></section>
 
 <style>
-#certificates{padding:20px 0 110px}
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px;margin:36px 7px 0}
-.fr{display:flex;flex-direction:column;min-height:180px;padding:14px;text-decoration:none;color:#2a1a10;background:linear-gradient(165deg,#fff3d8,#e7cc9c);box-shadow:0 0 0 7px #23150d,0 0 0 8.5px #b98345,0 26px 44px rgba(0,0,0,.6);transition:transform .35s}
+.wall{display:grid;gap:14px;margin-top:14px;perspective:1300px}
+.scr{position:relative;display:block;text-align:left;width:100%;padding:16px 18px;overflow:hidden;box-shadow:0 0 0 1.5px rgba(255,220,215,.34),0 0 50px rgba(255,70,80,.2),0 24px 50px rgba(0,0,0,.6);transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.scr:hover{box-shadow:0 0 0 2px #fff,0 0 80px rgba(255,70,80,.42)}
+.scr h3{font:400 clamp(38px,6svh,66px)/.95 var(--d)}.scr p{font-size:15px;margin-top:4px;max-width:44ch}
+.scr .open{font-weight:600;text-decoration:underline;text-underline-offset:4px;display:inline-block;margin-top:8px}
+.s1{background:linear-gradient(90deg,#7d0d3a 60%,rgba(125,13,58,.86) 78%,rgba(125,13,58,.3)),var(--sal) 100% 30%/47% auto no-repeat #7d0d3a;--sal:url(images/alankar-salon.webp)}@media(min-width:900px){.s1{background-image:linear-gradient(90deg,#7d0d3a 54%,rgba(125,13,58,.6) 72%,rgba(125,13,58,.12)),var(--sal)}}.s1 .st{justify-content:start;gap:22px}.s1 p{max-width:28ch}.s1 .st b{color:#ffd2a8}.s2{background:linear-gradient(90deg,#0b2c43 40%,rgba(11,44,67,.72) 66%,rgba(11,44,67,.25)),url(images/talentpath-peak.webp) 100% 22%/auto 108% no-repeat #0b2c43}.s2 .st{justify-content:start;gap:26px}.s2 .st b{color:#c3f53b}.s2 p{max-width:30ch}.lk{margin:14px 0 4px}.pi{display:block;width:100%;height:auto;margin:14px 0 4px;border-radius:6px}
+.st{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:8px;margin-top:10px;font-size:13px;line-height:1.2}.st b{display:block;font:400 30px/1 var(--d)}
+#ring{position:absolute;left:50%;bottom:-70px;width:min(120vw,820px);height:170px;translate:-50% 0;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,150,110,.8),inset 0 0 50px rgba(255,80,60,.45),0 0 50px rgba(255,80,60,.35);pointer-events:none;z-index:-1}
+@media(min-width:900px){.wall{grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}.scr{min-height:44svh;padding:28px}.s1{transform:rotateY(13deg)}.s2{transform:rotateY(-13deg)}.scr:hover{transform:none}.st b{font-size:48px}.st{margin-top:24px}.ph{text-align:center}.scr p{font-size:17px}}
+dialog{color:var(--ink);background:#170d13;border:0;padding:26px 22px;width:min(680px,94vw);max-height:88svh;overflow:auto;box-shadow:0 0 0 1.5px rgba(255,220,215,.3),0 40px 120px #000}
+dialog::backdrop{background:rgba(5,2,4,.82)}dialog h3{font:400 48px/1 var(--d);padding-right:56px}dialog ul{padding-left:20px;margin:14px 0 20px;display:grid;gap:10px}dialog .t{color:#f0a3a0;margin-top:6px}
+#x{position:absolute;right:10px;top:12px;min-height:44px;padding:0 14px;font-weight:600}
+</style>
+<section class="sc" aria-label="Projects"><div class="in"><h2 class="ph">Two systems I built</h2><div class="wall">
+<button class="scr s1" data-p="0"><h3>Alankar</h3><p>Booking and business platform for salons, spas and beauty parlours.</p><div class="st"><span><b>4</b>portals</span><span><b>73</b>pages</span><span><b>294</b>endpoints</span><span><b>2,415</b>tests</span></div><span class="open">Open project</span></button>
+<button class="scr s2" data-p="1"><h3>TalentPath</h3><p>Hiring platform that takes a candidate from job search to first payslip.</p><div class="st"><span><b>6</b>roles</span><span><b>8</b>hiring steps</span><span><b>120</b>fairness tests</span></div><span class="open">Open project</span></button>
+</div></div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:30px 26px;margin:26px 8px 0}
+.fr{position:relative;display:flex;flex-direction:column;min-height:clamp(150px,23svh,320px);padding:14px;text-decoration:none;color:#2a1a10;background:linear-gradient(165deg,#fff3d8,#e7cc9c);box-shadow:0 0 0 7px #23150d,0 0 0 8.5px #b98345,0 26px 44px rgba(0,0,0,.7),0 -30px 70px rgba(255,205,130,.17);transition:transform .4s}
 .fr:hover{transform:translateY(-6px)}
-.fr small{font-size:14px;font-weight:600;color:#8d1522}.fr h3{font:400 clamp(25px,3vw,36px)/1 var(--d);margin:6px 0}.fr span{font-size:14px;line-height:1.3}.fr u{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;text-underline-offset:3px}
-@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:48px}.fr{padding:22px;min-height:250px}}
+.fr small{font-size:14px;font-weight:600;color:#8d1522}.fr h3{font:400 clamp(24px,3.7svh,38px)/1 var(--d);margin:6px 0}.fr span{font-size:14px;line-height:1.3}.fr u{margin-top:auto;padding-top:8px;font-size:14px;font-weight:600;text-underline-offset:3px}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,1fr);gap:40px;margin:44px 8px 0}.fr{padding:24px;min-height:38svh}.ch{text-align:center}}
 </style>
-<section id="certificates" aria-label="Certificates"><div class="wrap"><h2 class="h2">Certificates</h2><div class="gal" id="gal"></div></div></section>
+<section class="sc" aria-label="Certificates"><div class="in"><h2 class="ch">Certificates</h2><div class="gal"></div></div></section>
 
 <style>
-#fly{height:330vh;background:var(--red);color:var(--bg)}
-#fly .st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:center}
-#ft{font:400 min(40svh,46vw)/.86 var(--d);white-space:nowrap;will-change:transform;padding-left:100vw}
-#ft span{display:inline-block;will-change:transform}
-#fly .cap{position:absolute;left:20px;bottom:22px;font-weight:600;font-size:15px}
-@media (prefers-reduced-motion:reduce){#fly{height:auto}#fly .st{position:static;height:auto;padding:90px 20px}#ft{white-space:normal;padding:0;font-size:clamp(64px,12vw,160px)}#fly .cap{display:none}}
+#con{padding:0;background:var(--red)}
+#pic{position:absolute;overflow:hidden}#pic img{position:absolute;display:block;left:50%;top:56px;width:min(66%,290px);height:auto;transform:translateX(-50%)}
+#cream{position:absolute;background:var(--cream)}
+.ct{position:absolute;z-index:2}.ct h2{color:#fff}
+.ct ul{list-style:none;padding:0;margin-top:14px}.ct li a{display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:46px;text-decoration:none;font-weight:600;border-bottom:1.5px solid rgba(255,255,255,.45);overflow-wrap:anywhere}.ct li a:hover{border-color:#fff}.ct li span{font-weight:500}
+#pic{left:0;top:0;width:100%;height:calc(100% - 328px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
+#cream{left:0;top:0;width:100%;height:calc(100% - 328px);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
+.ct{left:20px;right:20px;bottom:18px}
+@media(min-width:900px){#pic{left:auto;right:0;width:56%;height:100%;clip-path:polygon(26% 0,100% 0,100% 100%,0 100%)}#pic img{left:54%;top:84px;width:auto;height:112%}#cream{left:auto;right:0;width:60%;height:100%;clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}.ct{left:max(40px,calc(50vw - 620px));right:auto;width:min(39%,480px);bottom:auto;top:54%;transform:translateY(-50%)}}
 </style>
-<section id="fly" aria-label="I turn ideas into production-ready apps."><div class="st"><p id="ft" aria-hidden="true">I turn ideas into production-ready apps.</p><p class="cap" aria-hidden="true">Keep scrolling</p></div></section>
-
-<style>
-#contact{padding:110px 0 0;text-align:center;overflow:hidden}
-#contact .k{color:var(--cream);font-weight:500}
-.lt{font:400 clamp(120px,32vw,400px)/.82 var(--d);margin:16px 0 22px;letter-spacing:-.005em}
-.lt b{color:var(--red);font-weight:400}
-.mail{display:inline-block;font-size:clamp(18px,2.6vw,24px);font-weight:500;text-underline-offset:6px;overflow-wrap:anywhere}
-#contact .row{justify-content:center;margin:24px 0 12px}
-#contact .ph{color:var(--dim)}#contact .ph a{color:var(--ink)}
-footer{margin-top:96px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-block:20px;font-size:14px;color:var(--dim)}
-footer a{color:var(--ink)}
-</style>
-<section id="contact" aria-label="Contact"><div class="wrap">
-<p class="k">Have a project or a role in mind?</p>
-<h2 class="lt">let’s talk<b>.</b></h2>
-<a class="mail" href="mailto:akhimarepalli666@gmail.com">akhimarepalli666@gmail.com</a>
-<div class="row"><a class="btn" href="mailto:akhimarepalli666@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/akhil-marepalli-56694532b" target="_blank" rel="noopener">Connect on LinkedIn</a><a class="btn alt" href="Akhil_Marepalli_Resume.pdf" download>Download CV</a></div>
-<p class="ph">or call <a href="tel:+919063946939">+91 90639 46939</a></p>
+<section class="sc" id="con" aria-label="Contact"><div id="cream"></div><div id="pic"><img id="car" alt="Akhil Marepalli in a charcoal suit and white shirt"></div><div class="ct"><h2>Let’s build something reliable</h2><ul>
+<li><a href="mailto:akhimarepalli666@gmail.com">Email<span>akhimarepalli666@gmail.com</span></a></li>
+<li><a href="tel:+919063946939">Phone<span>+91 90639 46939</span></a></li>
+<li><a href="https://www.linkedin.com/in/akhil-marepalli-56694532b" target="_blank" rel="noopener">LinkedIn<span>akhil-marepalli</span></a></li>
+<li><a href="https://github.com/MarepalliAkhil" target="_blank" rel="noopener">GitHub<span>MarepalliAkhil</span></a></li></ul></div></section>
 </div>
-<footer><div class="wrap"><span>© 2026 Akhil Marepalli</span><a href="#home">Back to top</a></div></footer>
-</section>
+<div id="marks"></div>
 </main>
-
-<style>
-dialog{color:var(--ink);background:#170d13;border:0;padding:24px 20px;width:min(720px,94vw);max-height:88svh;overflow:auto;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 40px 120px #000}
-dialog::backdrop{background:rgba(5,2,4,.85)}
-dialog h3{font:400 52px/1 var(--d);padding-right:70px}dialog .t{color:var(--amber);margin-top:6px;font-size:15px}
-dialog .pi{width:100%;height:auto;margin:16px 0;border-radius:8px}
-dialog ul{list-style:disc;padding-left:20px;margin-top:18px;display:grid;gap:10px}
-#x{position:absolute;right:12px;top:14px;min-height:44px;padding:0 16px;font-weight:600;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line)}
-</style>
+<style>#film{padding:0;width:auto;background:#000;overflow:hidden}#film video{display:block;height:min(88svh,calc(94vw*16/9));aspect-ratio:9/16}#fx{position:absolute;z-index:2;right:6px;top:6px;min-height:44px;padding:0 14px;font-weight:600;background:rgba(8,5,8,.7);border-radius:3px}</style>
+<dialog id="film" aria-label="Short film"><button id="fx">Close</button><video src="film.mp4" playsinline controls preload="none"></video></dialog>
 <dialog id="dlg" aria-labelledby="dt"><button id="x">Close</button><div id="db"></div></dialog>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
 /* ---------- EDIT YOUR LINKS AND DETAILS HERE ---------- */
-const d=i=>`https://drive.google.com/file/d/${i}/view`;
-const certs=[['Cisco','Networking Essentials','Cisco Networking Academy',d('1XaYnivJrknhpRw_Nn-41Nnmwtcd4CySP')],['Red Hat','System Administration II','RH134, certificate of attendance',d('1ELZ8OGIhD29cXd4b8BRM6Q-vSmVT4zhM')],['Microsoft','Azure Fundamentals','AZ-900',d('1yyYkbwYhXaJjKs6WBfLklgz614RFHaxu')],['Cambridge','Linguaskill General','English, average score 161 (CEFR B2)',d('1dnHehJcSKJH5yUw0QePhVuravKuQj6-M')]];
-const projects=[
-{n:'Alankar',img:'images/alankar.webp',tc:'React 18, TypeScript, Django 5, PostgreSQL, WebSockets',ds:'Booking and business platform for salons, spas and beauty parlours, with 4 portals, 294 endpoints and 2,415 tests.',b:['Full-stack booking and business platform with 4 role-based portals (customer, receptionist, stylist, admin), 73 pages and 294 REST endpoints governed by one deny-by-default permission policy.','Dual-approval booking, expiring payment links, overlap-safe slot holds, POS with GST and coupons, stock ledgers, payroll linked to ratings, and live chat encrypted per conversation (AES-256-GCM).','2,415 automated tests (pytest, Vitest, Playwright, axe). Deployed on Vercel, Render and Neon with GitHub Actions CI. Sign-in secured with Argon2, httpOnly JWT cookies, CSRF and one-time email codes.'],live:'https://alankar-akhil.vercel.app',code:'https://github.com/MarepalliAkhil/Alankar'},
-{n:'TalentPath',img:'images/talentpath.webp',tc:'React 18, TypeScript, Tailwind CSS, Django 5.2, Channels, PostgreSQL',ds:'Hiring platform that takes a candidate from job search to first payslip, with 6 roles and an explainable match score.',b:['Hire-to-onboard platform covering jobs, applications, timed assignments, interviews, offers, onboarding, leave, attendance and payslips, with separate screens for candidate, recruiter, manager, employee, HR and admin.','Explainable 0 to 100 match score with the reasons behind it, and blind screening that hides identity until the technical interview. The fairness check ran 120 resume variants with 0 score changes.','HIRA, a rule-based assistant, books interview slots without double booking and answers questions from the user’s own data. One deny-by-default permission file guards both the API and the interface, and sensitive data is encrypted at rest.','Deployed on Vercel, Render and Neon with GitHub Actions CI. All people, companies and jobs in it are fictional. The first visit can take up to a minute while the free server wakes.'],live:'https://talentpath-akhil.vercel.app/',code:'https://github.com/MarepalliAkhil/TalentPath'}];
-const skills=[['Backend and data','Django, Django REST Framework, Spring Boot, FastAPI, Flask, JDBC, REST APIs, SQL, PostgreSQL, MySQL'],['Web','React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap'],['Languages','Java, Python, C'],['AI and ML','Machine learning, NLP, data preprocessing, model evaluation'],['Networking','TCP/IP, networking fundamentals, multicloud networking'],['Systems and tools','Linux (Red Hat), Git, GitHub, Postman, Vercel'],['Core concepts','Data structures and algorithms, OOP, DBMS, operating systems, MVC']];
-const road=[['Education',[['B.Tech, computer science','2023 to 2027','KL University, Vijayawada. CGPA 8.7 so far.'],['Intermediate','2021 to 2023','Sree Chaitanya Junior College, Khammam. TSBIE, 944 marks.'],['High school (SSC)','2021','Sree Vidhyanikethan High School, Khammam. CGPA 10.0.']]],['Experience',[['AI-ML virtual intern','Jul to Sep 2025','EduSkills (AICTE), Google for Developers. Supervised learning, preprocessing and model evaluation on real-world datasets.'],['Artificial intelligence intern','Jun to Jul 2025','Edunet Foundation (AICTE). NLP concepts, intelligent system design and hands-on AI labs.']]]];
-const names=['అఖిల్ మారేపల్లి','अखिल मारेपल्ली','ಅಖಿಲ್ ಮಾರೇಪಲ್ಲಿ','Akhil Marepalli'];
-const marquee=['Full-stack','Django','React','Linux','Cloud','PostgreSQL'];
+const certs=[['Cisco','Networking Essentials','','https://drive.google.com/file/d/1XaYnivJrknhpRw_Nn-41Nnmwtcd4CySP/view'],['Red Hat','System Administration II','RH134, certificate of attendance','https://drive.google.com/file/d/1ELZ8OGIhD29cXd4b8BRM6Q-vSmVT4zhM/view'],['Microsoft','Azure Fundamentals','AZ-900','https://drive.google.com/file/d/1yyYkbwYhXaJjKs6WBfLklgz614RFHaxu/view'],['Cambridge','Linguaskill General','English, average score 161 (CEFR B2)','https://drive.google.com/file/d/1dnHehJcSKJH5yUw0QePhVuravKuQj6-M/view']];
+const projects=[{n:'Alankar',img:A=>A.al,c:'https://github.com/MarepalliAkhil/Alankar',t:'React 18, TypeScript, Django 5, Django REST Framework, PostgreSQL, WebSockets',b:['Full-stack booking and business platform with 4 role-based portals (customer, receptionist, stylist, admin), 73 pages and 294 REST endpoints governed by one deny-by-default permission policy.','Dual-approval booking, expiring payment links, overlap-safe slot holds, POS with GST and coupons, stock ledgers, payroll linked to ratings, and live chat encrypted per conversation (AES-256-GCM).','2,415 automated tests (pytest, Vitest, Playwright, axe). Deployed on Vercel, Render and Neon with GitHub Actions CI. Sign-in secured with Argon2, httpOnly JWT cookies, CSRF and one-time email codes.'],l:['Visit the live site','https://alankar-akhil.vercel.app']},
+{n:'TalentPath',img:A=>A.tp,t:'React 18, TypeScript, Tailwind CSS, Django 5.2, Django REST Framework, Channels, PostgreSQL',b:['Hire-to-onboard platform covering jobs, applications, timed assignments, interviews, offers, onboarding, leave, attendance and payslips, with separate screens for candidate, recruiter, manager, employee, HR and admin.','Explainable 0 to 100 match score with the reasons behind it, and blind screening that hides identity until the technical interview. The fairness check ran 120 resume variants with 0 score changes.','HIRA, a rule-based assistant, books interview slots without double booking and answers questions from the user\u2019s own data. One deny-by-default permission file guards both the API and the interface, and sensitive data is encrypted at rest.','Deployed on Vercel, Render and Neon with GitHub Actions CI. All people, companies and jobs in it are fictional. The first visit can take up to a minute while the free server wakes.'],l:['Visit the live site','https://talentpath-akhil.vercel.app/'],c:'https://github.com/MarepalliAkhil/TalentPath'}];
+const skills={'Backend and data':['Django','Django REST Framework','Spring Boot','FastAPI','Flask','JDBC','REST APIs','SQL','PostgreSQL','MySQL'],'Web':['React (basic)','TypeScript','JavaScript','HTML','CSS','Tailwind CSS','Bootstrap'],'Languages':['Java','Python','C'],'AI and ML':['Machine learning','NLP','Data preprocessing','Model evaluation'],'Networking':['TCP/IP','Networking fundamentals','Multicloud networking'],'Systems and tools':['Linux (Red Hat)','Git','GitHub','Postman','Vercel'],'Core concepts':['Data structures and algorithms','OOP','DBMS','Operating systems','MVC architecture']};
+const road=[['Education',[['B.Tech, computer science','2023 to now','KL University, Vijayawada. CGPA 8.7'],['Intermediate','2021 to 2023','Sree Chaitanya Junior College, Khammam. TSBIE, 944 marks'],['High school (SSC)','2021','Sree Vidhyanikethan High School, Khammam. CGPA 10.0']]],['Experience',[['AI-ML virtual intern','Jul to Sep 2025','EduSkills (AICTE), Google for Developers. Supervised learning, preprocessing and model evaluation on real datasets'],['Artificial intelligence intern','Jun to Jul 2025','Edunet Foundation (AICTE). NLP concepts, intelligent system design and hands-on AI labs']]]];
 /* ------------------------------------------------------ */
+const A={al:'images/alankar.webp',aa:'images/alankar-salon.webp',tp:'images/talentpath.webp',pk:'images/talentpath-peak.webp',f:'images/akhil-front.webp',fm:'images/akhil-front-light.webp',b:'images/akhil-back.webp',bm:'images/akhil-back-light.webp'};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const arrow='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
-const star='<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 0l2.2 7.8L20 10l-7.8 2.2L10 20l-2.2-7.8L0 10l7.8-2.2z"/></svg>';
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const one=marquee.map(w=>`<span>${w}</span>${star}`).join('');$('#mq').innerHTML=one;$('.marq').append($('#mq').cloneNode(true));
-$('#skills').innerHTML=skills.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
-$('#list').innerHTML=projects.map((p,i)=>`<li><button class="pj" data-p="${i}"><img class="th" src="${p.img}" alt="" loading="lazy"><span><span class="nm">${p.n}</span><span class="tc">${p.tc}</span><span class="ds">${p.ds}</span></span><span class="ar">${arrow}</span></button></li>`).join('');
-$('#jr').innerHTML=road.map(g=>`<div><h3>${g[0]}</h3><ul>${g[1].map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span><p>${x[2]}</p></li>`).join('')}</ul></div>`).join('');
-$('#gal').innerHTML=certs.map(c=>`<a class="fr" href="${c[3]}" target="_blank" rel="noopener"><small>${c[0]}</small><h3>${c[1]}</h3><span>${c[2]}</span><u>View certificate</u></a>`).join('');
+const tabs=['Home','About','Skills','Journey','Projects','Certificates','Contact'],ids=tabs.map(t=>t.toLowerCase()),N=tabs.length;
+$('#car').src=A.f;$('#fb').src=A.f;$('#fbb').src=A.b;
+$('#nav div').innerHTML=tabs.map((t,i)=>`<a href="#${ids[i]}">${t}</a>`).join('');
+$('#marks').innerHTML=ids.map(i=>`<div class="mark" id="${i}"></div>`).join('');
+$('#name').innerHTML=[...'AKHIL'].map((c,i)=>`<span aria-hidden="true" style="transition-delay:${Math.abs(i-2)*.22}s">${c}</span>`).join('');
+$('.gal').innerHTML=certs.map(c=>`<a class="fr" href="${c[3]}" target="_blank" rel="noopener"><small>${c[0]}</small><h3>${c[1]}</h3><span>${c[2]}</span><u>View certificate</u></a>`).join('');
 
-/* preloader: name in four languages, then the red curtain */
-let skip=false;try{skip=sessionStorage.getItem('seen')=='1'}catch(e){}
-const finish=()=>{document.body.classList.add('done');document.body.classList.remove('wait')};
-const curtain=()=>{if(document.body.classList.contains('go'))return;document.body.classList.add('go');setTimeout(()=>{$('#pre').style.visibility='hidden';document.body.classList.remove('wait')},600);setTimeout(finish,1300);try{sessionStorage.setItem('seen','1')}catch(e){}};
-if(calm||skip||location.hash.length>1){finish()}else{let k=0;const tick=setInterval(()=>{k++;if(k<names.length){$('#say').textContent=names[k]}else{clearInterval(tick);curtain()}},520);$('#pre').addEventListener('click',()=>{clearInterval(tick);curtain()})}
+/* skills */
+const cats=Object.keys(skills),big=matchMedia('(min-width:900px)');let cat=0;
+const spots=n=>{const L=[];const m=big.matches;for(let i=0;i<n;i++){const s=i%2?1:-1,r=i>>1,rows=Math.ceil(n/2);
+ const y=m?14+(r+.5)*74/rows+(s>0?5:0):5+(r+.5)*86/rows+(s>0?4:0);const x=m?50+s*(24+(r%2)*15):50+s*(27-(r%2)*3);L.push([x,y,-s*(m?20:14)])}return L};
+const drawSk=()=>{const a=skills[cats[cat]],p=spots(a.length);$('#tiles').innerHTML=a.map((t,i)=>`<div class="tile" style="--x:${p[i][0]}%;--y:${p[i][1]}%;--ry:${p[i][2]}deg;--dl:${-i*1.3}s;--dp:${i*.06}s"><i>${t}</i></div>`).join('');$$('.cats button').forEach((b,i)=>b.setAttribute('aria-selected',i==cat))};
+$('.cats').innerHTML=cats.map(c=>`<button role="tab">${c}</button>`).join('');
+const mid=(el,smooth=true)=>{const p=el.parentElement;p.scrollTo({left:el.offsetLeft-p.clientWidth/2+el.offsetWidth/2,behavior:smooth&&!calm?'smooth':'auto'})};
+$$('.cats button').forEach((b,i)=>b.onclick=()=>{cat=i;drawSk();mid(b)});drawSk();
 
-/* header + menu */
-const hd=$('#hd'),menu=$('#menu'),mb=$('#mb');
-const setMenu=o=>{menu.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)menu.querySelector('a').focus();else mb.focus()};
-mb.onclick=()=>setMenu(true);$('#xm').onclick=()=>setMenu(false);
-menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
-addEventListener('keydown',e=>{if(e.key=='Escape'&&menu.classList.contains('open'))setMenu(false)});
+/* wall of screens: [title, line, target, art, phone x y w h ry rz, desktop x y w h ry rz] */
+const art={code:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#2a0713"/>'+[...Array(9)].map((_,i)=>`<path d="M${18+i%3*9} ${8+i*5.6}h${14+i*17%26}" stroke="${['#ff5d73','#ffc9a0','#d7445f'][i%3]}" stroke-width="2.4"/><path d="M${58+i*7%9} ${8+i*5.6}h${8+i*13%24}" stroke="#8a2c42" stroke-width="2.4"/>`).join('')+'</svg>',
+edu:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#33190a"/><circle cx="66" cy="26" r="20" fill="#ffae4d"/><path d="M28 60V40h14V30h14V20h14V30h14V40h14V60z" fill="#150a05"/><path d="M28 40h14V30h14V20h14V30h14V40h14" fill="none" stroke="#ffd9a0" stroke-width="1.2"/></svg>',
+net:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#0a2230"/>'+[[40,12],[40,30],[40,48],[64,20],[64,40],[88,30]].map((p,i,a)=>a.filter(q=>q[0]>p[0]&&q[0]-p[0]<30).map(q=>`<path d="M${p}L${q}" stroke="#3f9fc4" stroke-width=".9"/>`).join('')+`<circle cx="${p[0]}" cy="${p[1]}" r="3.6" fill="#9be7ff"/>`).join('')+'</svg>',
+cert:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#2a1a0e"/><rect x="42" y="9" width="46" height="36" fill="#f4dfb4" stroke="#b98345" stroke-width="2.5"/><path d="M50 19h30M54 26h22M54 32h14" stroke="#8d5a2a" stroke-width="2"/><path d="M76 36l-4 17 6-4 6 4-3-17z" fill="#a3131f"/><circle cx="78" cy="36" r="6" fill="#e5132d"/></svg>',
+git:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#15131c"/>'+[...Array(60)].map((_,i)=>`<rect x="${24+i%12*6.4}" y="${14+Math.floor(i/12)*6.6}" width="5" height="5" fill="${['#2b2738','#59417a','#8f63c9','#c9a2ff'][(i*i*7+i*3)%11%4]}"/>`).join('')+'</svg>',
+link:'<svg viewBox="0 0 100 60" preserveAspectRatio="xMidYMid slice"><rect width="100" height="60" fill="#0b1f3d"/><circle cx="56" cy="24" r="8" fill="#8fc0ff"/><path d="M41 50a15 15 0 0 1 30 0z" fill="#8fc0ff"/><circle cx="80" cy="29" r="6" fill="#4c86d8"/><path d="M71 50a11 11 0 0 1 20 0z" fill="#4c86d8"/></svg>'};
+const tvs=[['Skills','Full-stack, ML, Linux','#skills','code',[17.5,44.3,31,11.6,20,3],[24,28,20,23,20,7]],['Education','KL University, 8.7','#journey','edu',[50,44.3,31,11.6,0,0],[11,53,17.5,22,30,5]],['Alankar','2,415 tests','p0','al',[82.5,44.3,31,11.6,-20,-3],[76,28,20,23,-20,-7]],
+['Internships','2 in AI and ML','#journey','net',[17.5,57,31,11.6,20,1],[34.5,55,14.5,18.5,12,2]],['GitHub','See my code','https://github.com/MarepalliAkhil','git',[50,57,31,11.6,0,0],[50,53.5,13.5,16.5,0,0]],['TalentPath','Job to payslip','p1','tp',[82.5,57,31,11.6,-20,-1],[65.5,55,14.5,18.5,-12,-2]],
+['Certificates','4 earned','#certificates','cert',[16.5,69.7,29,11.6,24,-2],[89,53,17.5,22,-30,-5]],['Contact','Let’s talk','#contact','car',[83.5,69.7,29,11.6,-24,2],[84.5,80,18,21,-24,3]],['LinkedIn','Connect with me','https://www.linkedin.com/in/akhil-marepalli-56694532b','link',[0,0,0,0,0,0],[15.5,80,18,21,24,-3]]];
+const hub=()=>{const m=big.matches?5:4,st=(v,d)=>`--x:${v[0]}%;--y:${v[1]}%;--w:${v[2]}%;--h:${v[3]}%;--ry:${v[4]}deg;--rz:${v[5]}deg;--on:${d}s`;
+$('#hub').innerHTML=`<div class="tv big" style="${st(m==5?[50,26,29.5,30,0,0]:[50,25,93,25,0,0],.05)}"><img src="${A.f}" alt=""><h2>I build it, deploy it and fix it when it breaks</h2><p>B.Tech CSE undergraduate with hands-on Python and ML, full-stack, Linux and networking work. Looking for a software or infrastructure role.</p></div>`+tvs.map((t,i)=>{const p=t[2][0]=='p',e=t[2][0]=='h',in_=`${t[3]=='al'?`<img src="${A.aa}" alt="" style="width:52%;object-position:50% 22%">`:t[3]=='tp'?`<img src="${A.pk}" alt="" style="width:54%;object-position:50% 20%">`:t[3]=='car'?`<img src="${A.f}" alt="" style="width:50%;object-position:50% 0;background:#c9122b">`:art[t[3]]}<b>${t[0]}</b><span>${t[1]}</span>`,c=`class="tv${i==8?' wide':''}" style="${st(t[m],.16+i*.09)}"`;return p?`<button ${c} data-p="${t[2][1]}">${in_}</button>`:`<a ${c} href="${t[2]}"${e?' target="_blank" rel="noopener"':''}>${in_}</a>`}).join('')};
+hub();big.addEventListener('change',hub);
 
-/* work: preview follows the pointer */
-const peek=$('#peek'),fine=matchMedia('(hover:hover) and (pointer:fine) and (min-width:900px)');let px=0,py=0,tx=0,ty=0,raf=0;
-const mv=()=>{px+=(tx-px)*.2;py+=(ty-py)*.2;peek.style.left=px+'px';peek.style.top=py+'px';raf=Math.abs(tx-px)+Math.abs(ty-py)>.5?requestAnimationFrame(mv):0};
-$$('.pj').forEach(b=>{b.addEventListener('pointerenter',e=>{if(!fine.matches)return;peek.src=projects[b.dataset.p].img;px=tx=e.clientX;py=ty=e.clientY;mv();peek.classList.add('on')});b.addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;if(!raf)raf=requestAnimationFrame(mv)});b.addEventListener('pointerleave',()=>peek.classList.remove('on'))});
-const dlg=$('#dlg');
-$$('.pj').forEach(b=>b.onclick=()=>{const p=projects[b.dataset.p];peek.classList.remove('on');$('#db').innerHTML=`<h3 id="dt">${esc(p.n)}</h3><p class="t">${esc(p.tc)}</p><img class="pi" src="${p.img}" alt="${esc(p.n)} home page"><div class="row"><a class="btn" href="${p.live}" target="_blank" rel="noopener">Visit the live site${arrow}</a><a class="btn alt" href="${p.code}" target="_blank" rel="noopener">View code</a></div><ul>${p.b.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;dlg.showModal()});
+/* journey */
+$('.trk').innerHTML=road.map(g=>`<section><h3>${g[0]}</h3><ol>${g[1].map(x=>`<li><b>${x[0]}<span>${x[1]}</span></b><p>${x[2]}</p></li>`).join('')}</ol></section>`).join('');
+
+/* projects */
+
+const dlg=$('#dlg');document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=projects[b.dataset.p];$('#db').innerHTML=`<h3 id="dt">${p.n}</h3><p class="t">${p.t}</p>${p.img?`<img class="pi" src="${p.img(A)}" alt="${p.n} home page">`:""}<div class="row lk"><a class="btn" target="_blank" rel="noopener" href="${p.l[1]}">${p.l[0]}</a>${p.c?` <a class="btn alt" target="_blank" rel="noopener" href="${p.c}">View code</a>`:""}</div><ul>${p.b.map(t=>`<li>${t}</li>`).join('')}</ul>`;dlg.showModal()});
+const film=$('#film'),vid=$('#film video');$('#play').onclick=()=>{film.showModal();vid.currentTime=0;vid.play().catch(()=>{})};$('#fx').onclick=()=>film.close();film.onclose=()=>vid.pause();film.onclick=e=>{if(e.target==film)film.close()};
 $('#x').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target==dlg)dlg.close()};
 
-/* flying letters */
-const ft=$('#ft'),fly=$('#fly');ft.innerHTML=[...ft.textContent].map(c=>c==' '?'<span>&nbsp;</span>':`<span>${esc(c)}</span>`).join('');
-const L=$$('#ft span').map((el,i)=>{const r=a=>Math.sin(i*12.9898+a*78.233)*43758.5453%1;return{el,dx:(Math.abs(r(1))*.6+.3),dy:r(2)*.7,rt:r(3)*40,x:0,w:0}});
-let W=0,H=0,tw=0;const meas=()=>{W=innerWidth;H=innerHeight;const base=ft.getBoundingClientRect().left;L.forEach(l=>{l.el.style.transform='';const b=l.el.getBoundingClientRect();l.x=b.left-base;l.w=b.width});tw=ft.scrollWidth-W};
-const ss=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
-const flyDraw=()=>{if(calm)return;const r=fly.getBoundingClientRect();if(r.bottom<0||r.top>H)return;const p=Math.min(1,Math.max(0,-r.top/(r.height-H)));tw=ft.scrollWidth-W;const X=-p*(tw+W*.42);ft.style.transform=`translateX(${X}px)`;const fs=parseFloat(getComputedStyle(ft).fontSize);
- for(const l of L){const sx=X+l.el.offsetLeft+l.el.offsetWidth/2;const s=ss((sx-W*.62)/(W*.4));l.el.style.transform=s>0?`translate(${l.dx*s*fs}px,${l.dy*s*fs}px) rotate(${l.rt*s}deg)`:''}};
+/* ---------- scroll: one swipe, one scene ---------- */
+const stage=$('#stage'),scs=$$('.sc'),bgs=$$('.bg'),links=$$('#nav a');let act=-1,P=0,W=0,H=0,t0=performance.now(),last=t0,tl=calm?9:0;
+const go=i=>scrollTo({top:$('#'+ids[i]).offsetTop,behavior:calm?'auto':'smooth'});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){const i=ids.indexOf(a.hash.slice(1));if(i>=0){e.preventDefault();go(i)}}});
+addEventListener('keydown',e=>{if(dlg.open||film.open)return;if(e.key=='ArrowRight')go(Math.min(N-1,act+1));if(e.key=='ArrowLeft')go(Math.max(0,act-1))});
+const setAct=i=>{if(i==act)return;act=i;scs.forEach((s,j)=>s.inert=j!=i);links.forEach((l,j)=>j==i?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));mid(links[i]);if(i==2)drawSk();};
+const size=()=>{W=stage.clientWidth;H=stage.clientHeight;const n=$('#name');n.style.fontSize='200px';let w=0;n.querySelectorAll('span').forEach(s=>w+=s.offsetWidth);w+=0;const port=W<900;const fs=port?200*W*.93/w:Math.min(200*W*.47/w,H*.62);n.style.fontSize=fs+'px';n.dataset.s=port?Math.min(1.5,Math.max(.8,H*.205/(fs*.74))):1;n.dataset.y=port?H*.1-fs*.16*Math.min(1.5,Math.max(.8,H*.205/(fs*.74))):H*.1;drawSk();if(R){R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();trail()}};
 
-const onScroll=()=>{hd.classList.toggle('sc',scrollY>20);flyDraw()};
-addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{meas();onScroll()});
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{meas();onScroll()});meas();onScroll();
+/* ---------- 3D figure made from the real photos ---------- */
+let R,cam,scene,fig,uF,uB,tr=[],ready=0;
+// per scene: x (0-1), top of head (0-1), size, turn, light, rim colour, alpha
+const keys=()=>W<900?[[.5,.232,.90,0,1,[.95,.12,.16],1],[.5,.635,.72,1,.8,[1,.16,.2],1],[.5,.3,.98,1,.7,[1,.2,.3],1],[.5,.72,.8,1,.62,[1,.55,.2],1],[.5,.79,.7,1,.6,[1,.35,.28],1],[.5,.75,.8,1,.65,[1,.7,.35],1],[.5,.2,1.1,2,1,[1,.2,.2],0]]
+ :[[.72,.125,H/W*.6,0,1,[.95,.12,.16],1],[.5,.6,H/W*.46,1,.8,[1,.16,.2],1],[.5,.3,H/W*.66,1,.7,[1,.2,.3],1],[.5,.76,H/W*.6,1,.6,[1,.55,.2],1],[.5,.62,H/W*.5,1,.65,[1,.35,.28],1],[.5,.72,H/W*.5,1,.65,[1,.7,.35],1],[.7,.13,H/W*.76,2,1,[1,.2,.2],0]];
+const D=6,FOV=2*Math.atan(.5/D)*180/Math.PI;
+const vs='uniform sampler2D m;varying vec2 u;varying vec3 vn;varying vec3 vp;uniform float dz;void main(){u=uv;vec3 p=position;vec3 s=texture2D(m,uv).rgb;p.z+=(s.b-.36)*dz;vec4 q=modelViewMatrix*vec4(p,1.);vp=q.xyz;gl_Position=projectionMatrix*q;}';
+const fs='precision highp float;uniform sampler2D t,m;uniform mat3 nm;uniform vec3 rim;uniform float amb,al,turn,F,wk;varying vec2 u;varying vec3 vp;void main(){vec4 c=texture2D(t,u);vec3 s=texture2D(m,u).rgb*2.-1.;vec3 n=vec3(s.r,s.g,0.);n.z=sqrt(max(0.,1.-dot(n.xy,n.xy)));n=normalize(nm*n);float e=pow(clamp(length(n.xy)*1.12-.28,0.,1.),1.5)*(1.-.93*smoothstep(.2,.85,turn));float side=.55+.45*n.x;float top=.6+.4*n.y;vec3 k=c.rgb*amb*(1.-.9*turn)+rim*e*(.5+.75*F)*side*top*(.55+c.rgb*1.8);k+=rim*pow(e,2.6)*(.12+.5*F);float a=c.a*al*smoothstep(.22*F,.03+.19*wk+.40*F,u.y);if(a<.01)discard;gl_FragColor=vec4(k*a,a);}';
+const trail=()=>{tr.forEach(o=>{scene.remove(o);o.geometry.dispose()});tr=[];const a=W/H,m=W<900,rx=m?.46*a:.4*a,c=[];
+ for(let i=0;i<9;i++){const g=i/9*Math.PI*2;c.push(new THREE.Vector3(Math.cos(g)*rx,(m?-.12:-.1)+Math.sin(g*2+.6)*.11+Math.sin(g)*.05,Math.sin(g)*.42))}
+ const cu=new THREE.CatmullRomCurve3(c,true);[[.0028,1,0],[.018,.2,1]].forEach(([r,o,h])=>{const ms=new THREE.Mesh(new THREE.TubeGeometry(cu,260,r,8,true),new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneFactor,uniforms:{T:{value:0},o:{value:0},k:{value:o},h:{value:h}},vertexShader:'varying vec2 u;varying float f;void main(){u=uv;vec3 n=normalize(normalMatrix*normal);f=abs(n.z);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 u;varying float f;uniform float T,o,k,h;void main(){float q=fract(u.x-T*.11);float b=pow(q,2.6);vec3 c=mix(vec3(1.,.16,.2),vec3(1.,.88,.8),(1.-h)*b);float w=mix(1.,pow(f,3.),h);gl_FragColor=vec4(c*(b+.05)*k*o*w,0.);}'}));ms.renderOrder=h?6:5;scene.add(ms);tr.push(ms)})};
+const init=async()=>{
+ if(!window.THREE)throw 0;R=new THREE.WebGLRenderer({canvas:$('#gl'),alpha:true,antialias:true,premultipliedAlpha:true});R.setClearColor(0,0);
+ scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(FOV,1,.1,20);cam.position.z=D;
+ const L=s=>new Promise((y,n)=>new THREE.TextureLoader().load(s,x=>{x.anisotropy=4;y(x)},0,n));const T=await Promise.all([A.f,A.fm,A.b,A.bm].map(L));
+ fig=new THREE.Group();const geo=new THREE.PlaneGeometry(1,1252/720,110,190);
+ const mk=(t,m,o)=>{const u={t:{value:t},m:{value:m},dz:{value:.16},nm:{value:new THREE.Matrix3()},rim:{value:new THREE.Vector3()},amb:{value:0},al:{value:1},turn:{value:0},F:{value:0},wk:{value:1}};const x=new THREE.Mesh(geo,new THREE.ShaderMaterial({uniforms:u,vertexShader:vs,fragmentShader:fs,transparent:true,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneMinusSrcAlphaFactor}));x.renderOrder=3;fig.add(x);return[u,x]};
+ const f=mk(T[0],T[1]),b=mk(T[2],T[3]);b[1].rotation.y=Math.PI;uF=f;uB=b;scene.add(fig);
+ready=1};
+let push=0;
+let mx=0,smx=0;addEventListener('pointermove',e=>{if(e.pointerType=='mouse')mx=e.clientX/W-.5});
+const ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+const frame=(dt,T)=>{
+ const tgt=Math.min(N-1,scrollY/H);P=calm?tgt:P+(tgt-P)*(1-Math.exp(-dt*5.5));if(Math.abs(P-tgt)<.0005)P=tgt;
+ setAct(Math.round(tgt));
+ if(tgt>.05&&tl<9)tl=9;if(ready||tl>=9||document.body.classList.contains('nogl'))tl+=dt;if(tl>1.5)stage.classList.remove('pre'),document.body.classList.remove('pre');
+ scs.forEach((s,i)=>{const q=Math.abs(P-i),o=i==N-1?ss(.55,.95,P-i+1):i==0?1-ss(.02,.17,P):1-ss(.16,.46,q);s.style.opacity=o;if(i==1)s.classList.toggle('live',P>.72&&P<1.4);s.style.visibility=o>.004?'visible':'hidden';s.style.transform=i==N-1?`translateX(${(1-ss(.3,1,P-i+1))*18}%)`:i==1?'none':`translateY(${(i-P)*12}%)`;const b=bgs[i],g=1-ss(.2,.85,q);b.style.opacity=i?g:g*Math.min(1,tl/3);b.style.visibility=g>.004?'visible':'hidden';});
+ const nm=$('#name'),o=1-ss(.05,.5,P);nm.style.opacity=o;nm.style.visibility=o>.01?'visible':'hidden';nm.style.transform=`translateY(${+nm.dataset.y}px) scale(${1+push*.25},${nm.dataset.s*(1+push*.25)})`;
+ if(!ready){ // no WebGL on this device: same scenes with flat photos
+  if(!document.body.classList.contains('nogl'))return;
+  const K=keys(),i=Math.min(N-2,Math.floor(P)),r=P-i,e=ss(0,1,r),v=j=>mix(K[i][j],K[i+1][j],e),u=v(2)*W/720,x=v(0)*W-360*u,y=v(1)*H,c=Math.cos(mix(K[i][3],K[i+1][3],ss(.12,.88,e))*Math.PI),k=Math.max(.02,Math.abs(c)),o=v(6)>.99?1:ss(.35,1,v(6));
+  $('#fb').style.cssText=`opacity:${c>0?o:0};transform:translate(${x+360*u*(1-k)}px,${y}px) scale(${u*k},${u})`;$('#fbb').style.cssText=`opacity:${c>0?0:o};filter:brightness(.8);transform:translate(${x+360*u*(1-k)}px,${y}px) scale(${u*k},${u})`;return}
+ const K=keys(),i=Math.min(N-2,Math.floor(P)),r=P-i,e=ss(0,1,r),a=K[i],b=K[i+1],v=j=>mix(a[j],b[j],e);
+ const walk=0,as=W/H;smx+=(mx-smx)*.06;
+ let w=v(2)*as*(1-.5*walk),h=w*1252/720;const st=tl*5.2;
+ const hero=1-ss(.04,.3,P),idle=calm?0:Math.sin(T*.7)*.045*(1-.75*hero);
+ const br=calm?0:.012*(1-Math.cos(T*.45))*hero+push+(calm?0:.16*(1-ss(0,4.2,tl)));w*=1+br;h*=1+br;const hy=h*.1;
+ fig.scale.setScalar(w);fig.position.set((v(0)-.5)*as+walk*Math.sin(st)*.012,.5-v(1)-h/2+hy*br+.012*w-walk*(.1-.012*Math.abs(Math.sin(st)))+(calm?0:Math.sin(T*1.3)*.0015),0);
+ const ry=mix(a[3],b[3],ss(.12,.88,e))*Math.PI;fig.rotation.y=ry+idle+smx*(.28-.23*hero)+walk*Math.sin(st)*.09;fig.rotation.z=walk*Math.sin(st)*.018;
+ const turn=Math.abs(Math.sin(ry)),lit=v(4)*ss(.9,2.6,tl),rim=[0,1,2].map(j=>mix(a[5][j],b[5][j],e)),front=Math.cos(fig.rotation.y)>0;
+ fig.updateMatrixWorld();cam.updateMatrixWorld();
+ for(const [u,m] of [uF,uB]){u.nm.value.getNormalMatrix(m.matrixWorld);const q=ss(.5,2.2,tl);u.rim.value.set(rim[0]*q,rim[1]*q,rim[2]*q);u.amb.value=lit;u.al.value=v(6)>.99?1:ss(.35,1,v(6));u.turn.value=turn;u.wk.value=walk;u.dz.value=mix(.012,.16,ss(0,.35,turn)+(1-ss(0,.35,turn))*walk*.5);u.F.value=.5-.5*Math.cos(ry)}
+ uF[1].renderOrder=front?4:2;uB[1].renderOrder=front?2:4;
+ {}
+ const tk=1-ss(.15,.6,Math.abs(P-2));tr.forEach(x=>{x.visible=tk>.01;x.material.uniforms.T.value=T;x.material.uniforms.o.value=tk});
+R.render(scene,cam)};
+const loop=n=>{const dt=Math.min(.05,(n-last)/1e3);last=n;if(!document.hidden)frame(dt,(n-t0)/1e3);requestAnimationFrame(loop)};
+document.body.classList.add('pre');
+addEventListener('resize',()=>size());size();
+const j=ids.indexOf(location.hash.slice(1));if(j>0){scrollTo({top:$('#'+ids[j]).offsetTop,behavior:'instant'});P=j;tl=9}
+init().then(size).catch(()=>{R=null;document.body.classList.add('nogl')});
+document.fonts&&document.fonts.ready.then(size);requestAnimationFrame(loop);
 }
 </script>
-</body>
-</html>
+</body></html>
